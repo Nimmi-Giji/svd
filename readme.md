@@ -19,7 +19,7 @@ This project implements **Singular Value Decomposition (SVD)** to perform low-ra
 |40  | 36.24 | 66.14 | -59.2% |
 
 ### The "Sweet Spot" ($k=15$)
-In image processing, **30 dB** is generally considered the threshold for "good" quality where the human eye perceives minimal distortion. At **Rank 15**, this project achieves a PSNR of **30.86 dB**, maintaining high fidelity while reducing the raw data footprint by **~40%**.
+In image processing, **30 dB** is generally considered the threshold for good quality where the human eye perceives minimal distortion. At **Rank 15**, this project achieves a PSNR of **30.86 dB**, maintaining high fidelity while reducing the raw data footprint by **~40%**.
 
 ###  The Breakeven Point ($k=25$)
 SVD is not always "free" compression. Because we must store the singular vectors ($U$ and $V^T$), there is a mathematical overhead.
@@ -27,7 +27,7 @@ SVD is not always "free" compression. Because we must store the singular vectors
 - In this project, the **Breakeven Point** occurs at **Rank 25**. Beyond this rank, the cost of storing the high-precision mathematical components exceeds the cost of storing the raw pixel grid.
 
 ##  Mathematical Analysis
-The project generates a **Singular Value Decay** plot. The "elbow" of this curve confirms that the majority of the image's "energy" or structural information is concentrated in the first few singular values, justifying the use of low-rank approximation.
+The project generates a **Singular Value Decay** plot. The elbow of this curve confirms that the majority of the image's energy or structural information is concentrated in the first few singular values, justifying the use of low-rank approximation.
 
 
 

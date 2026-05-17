@@ -1,6 +1,7 @@
 # SVD Image Compression & Analysis
 
 This project implements **Singular Value Decomposition (SVD)** to perform low-rank approximation for image compression. It evaluates the trade-off between visual fidelity (PSNR) and storage efficiency.
+[View the Report (PDF)](./docs/SVD.pdf)
 
 ## Key Features
 - **Matrix Decomposition:** Truncates $U, \Sigma, V^T$ matrices to reduce data footprint.
